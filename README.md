@@ -105,3 +105,7 @@ GitHub: [@Kyomuhendo-Isihaka](https://github.com/Kyomuhendo-Isihaka)
 ---
 
 > Building practical software for real-world operations.
+
+## Storefront acceptance scenarios
+
+Use test products and fictional customer details to verify cart quantities, checkout totals, order tracking and QR scanning. Confirm that unauthenticated visitors cannot access administration routes. Avoid live payment credentials during testing.
